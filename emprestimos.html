@@ -47,10 +47,43 @@
         color: var(--texto-secundario-e-borda);
         /* quando passa o mouse */
       }
+
+      body {
+        background-color: var(--bg-fundo);
+      }
+
+      .painel-tabela {
+        background-color: var(--cabecalho);
+        --bs-border-color: var(--texto-secundario-e-borda);
+      }
+
+      .tabela-loja {
+        --bs-table-bg: var(--cabecalho);
+        --bs-table-color: var(--texto);
+        --bs-table-striped-color: var(--texto);
+        --bs-table-striped-bg: rgb(145 76 43 / 8%);
+      }
+
+      .tabela-loja thead {
+        --bs-table-bg: #f2e5d9;
+      }
+
+      .btn {
+        color: var(--texto);
+        border: var(--texto-secundario-e-borda) solid 2px;
+      }
+
+      .btn:hover {
+        color: var(--cabecalho);
+        background: var(--texto);
+        /* quando passa o mouse */
+      }
+
     </style>
   </head>
 
   <body>
+    <!-- cabeçalho -->
     <header>
       <nav
         class="navbar navbar-expand-lg"
@@ -99,49 +132,159 @@
                 </a>
               </li>
             </ul>
-
           </div>
         </div>
       </nav>
     </header>
 
-    <main>
-      <table class="table">
-        <thead>
-          <tr>
-            <th scope="col">ID</th>
-            <th scope="col">Beneficiário</th>
-            <th scope="col">Item</th>
-            <th scope="col">Retirada</th>
-            <th scope="col">Tempo</th>
-            <th scope="col">Ação</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">1</th>
-            <td>Maria Luiza dos Santos</td>
-            <td>2 - feminino</td>
-            <td>14/12/2026</td>
-            <td>2 dias</td>
-            <td>
-              <button type="button" class="btn btn-primary">Devolver</button>
-            </td>
-          </tr>
-          <tr>
-            <th scope="row">2</th>
-            <td>Jacob</td>
-            <td>Thornton</td>
-            <td>@fat</td>
-          </tr>
-          <tr>
-            <th scope="row">3</th>
-            <td>John</td>
-            <td>Doe</td>
-            <td>@social</td>
-          </tr>
-        </tbody>
-      </table>
+    <main class="container-fluid px-3 px-md-4 py-3">
+    
+      <!-- cards -->
+      <div class="row row-cols-1 row-cols-md-3 g-3 mb-3">
+        <div class="col">
+          <div
+            class="card h-100 shadow-sm"
+            style="
+              background-color: var(--cabecalho);
+              color: var(--texto);
+              border-color: var(--texto-secundario-e-borda);
+            "
+          >
+            <div class="card-body">
+              <h2 class="h6 mb-2">Empréstimos ativos</h2>
+              <p class="fs-3 fw-bold mb-0">2</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div
+            class="card h-100 shadow-sm"
+            style="
+              background-color: var(--cabecalho);
+              color: var(--texto);
+              border-color: var(--texto-secundario-e-borda);
+            "
+          >
+            <div class="card-body">
+              <h2 class="h6 mb-2">Devoluções próximas</h2>
+              <p class="fs-3 fw-bold mb-0">2</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div
+            class="card h-100 shadow-sm"
+            style="
+              background-color: var(--cabecalho);
+              color: var(--texto);
+              border-color: var(--texto-secundario-e-borda);
+            "
+          >
+            <div class="card-body">
+              <h2 class="h6 mb-2">Ativos há mais de 7 dias</h2>
+              <p class="fs-3 fw-bold mb-0">2</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- tabela de empréstimos -->
+      <div class="painel-tabela border rounded-3 p-3">
+        <h1 style="color: var(--texto); font-size: 1.8rem; margin-bottom: 1.2rem;">Empréstimos Ativos</h1>
+        <div class="table-responsive">
+          <table class="table tabela-loja table-striped align-middle mb-0">
+            <thead>
+              <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Beneficiário</th>
+                <th scope="col">Item</th>
+                <th scope="col">Retirada</th>
+                <th scope="col">Tempo</th>
+                <th scope="col">Ação</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">1</th>
+                <td>Maria Luiza dos Santos</td>
+                <td>2 - feminino</td>
+                <td>14/12/2026</td>
+                <td>2 dias</td>
+                <td>
+                  <button type="button" class="btn btn-outline-primary">
+                    Devolver
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">2</th>
+                <td>Julia Fernardes</td>
+                <td>3 - feminino</td>
+                <td>12/12/2026</td>
+                <td>4 dias</td>
+                <td>
+                  <button type="button" class="btn btn-outline-primary">
+                    Devolver
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">3</th>
+                <td>José da Silva Pereira</td>
+                <td>4 - masculino</td>
+                <td>06/12/2026</td>
+                <td>10 dias</td>
+                <td>
+                  <button type="button" class="btn btn-outline-primary">
+                    Devolver
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">4</th>
+                <td>Francisca Toledo Martins</td>
+                <td>6 - feminino</td>
+                <td>03/12/2026</td>
+                <td>13 dias</td>
+                <td>
+                  <button type="button" class="btn btn-outline-primary">
+                    Devolver
+                  </button>
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">5</th>
+                <td>Alceu Lovelance</td>
+                <td>1 - masculino</td>
+                <td>01/12/2026</td>
+                <td>15 dias</td>
+                <td>
+                  <button type="button" class="btn btn-outline-primary">
+                    Devolver
+                  </button>
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">6</th>
+                <td>Mariana Fagundes/td></td>
+                <td>4 - feminino</td>
+                <td>16/11/2026</td>
+                <td>30 dias</td>
+                <td>
+                  <button type="button" class="btn btn-outline-primary">
+                    Devolver
+                  </button>
+                  <!-- colocar emoji ao lado do tempo -->
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
 
       <!--  modal para cadastrar pessoas -->
     </main>
