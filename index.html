@@ -46,6 +46,17 @@
         color: var(--texto-secundario-e-borda);
         /* quando passa o mouse */
       }
+
+      body {
+        background-color: var(--bg-fundo);
+        color: var(--texto);
+      }
+
+      .painel-inicio {
+        max-width: 52rem;
+        background-color: var(--cabecalho);
+        border: 1px solid var(--texto-secundario-e-borda);
+      }
     </style>
   </head>
 
@@ -103,6 +114,26 @@
         </div>
       </nav>
     </header>
+
+    <main class="container py-4 py-md-5">
+      <section
+        class="painel-inicio mx-auto rounded-4 p-4 p-md-5 shadow-sm"
+        aria-labelledby="titulo-inicio"
+      >
+        <h1 id="titulo-inicio" class="h2 fw-bold mb-3">
+          Loja Solidária Irmã Dulce
+        </h1>
+
+        <p class="fs-5 lh-lg mb-0">
+          A Loja Solidária Irmã Dulce, criada pela Lei Ordinária Municipal nº
+          5.373/2022, é um projeto social, mantido pela prefeitura municipal de
+          Uruguaiana, administrada pela Secretaria de Desenvolvimento Social
+          (SEDES), que recebe doações de roupas, calçados e acessórios, realiza
+          triagem, efetua a higienização, organiza os itens e, posteriormente,
+          efetua doações para famílias em situação de vulnerabilidade social.
+        </p>
+      </section>
+    </main>
 
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
